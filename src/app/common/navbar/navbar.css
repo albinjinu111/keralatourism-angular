@@ -1,0 +1,9 @@
+ul{
+    display: flex;
+    list-style-type: none;
+    padding: 10px;
+    background-color: aquamarine;
+    justify-content: space-around;
+    cursor: pointer;
+
+}
